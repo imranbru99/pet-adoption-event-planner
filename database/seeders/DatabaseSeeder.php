@@ -249,5 +249,7 @@ Staff: field ops and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
